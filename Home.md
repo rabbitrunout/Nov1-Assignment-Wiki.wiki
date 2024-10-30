@@ -10,10 +10,27 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
 
 # Table of Contents
 
-# Installation
+<a href="#installation"> Installation </a>
+<a href="#contributing"> Contributing </a>
+<a href="#credits"> Credits </a>
+<a href="#lincense"> Lincense </a>
 
-# Usage
+<h1 id="installation">Installation</h1>
+<p>some installation directions</p>
+<p>&nbsp;</p>
 
-# Contributing
+<h1 id="contributing">Contributing</h1>
+<p>some installation directions</p>
+<p>&nbsp;</p>
 
-# Credits
+<h1 id="credits">Credits</h1>
+<p>some installation directions</p>
+<p>&nbsp;</p>
+
+<h1 id="lincense">Lincense</h1>
+<p>some installation directions</p>
+<p>&nbsp;</p>
+
+
+
+
