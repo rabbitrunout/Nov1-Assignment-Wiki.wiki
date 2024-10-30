@@ -9,12 +9,11 @@ Welcome to the Nov1-Assignment-Wiki wiki!
 This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It is a simple demonstration of a wiki.
 
 # Table of Contents
- <li>
-<a href="#installation"> Installation </a> <br>
-<a href="#contributing"> Contributing </a> <br>
-<a href="#credits"> Credits </a>
-<a href="#lincense"> Lincense </a>
-</li>
+ <li> <a href="#installation"> Installation </a> <br> </li>
+ <li> <a href="#contributing"> Contributing </a> <br> </li>
+ <li> <a href="#credits"> Credits </a> </li>
+ <li> <a href="#lincense"> Lincense </a> </li>
+
 
 <h1 id="installation">Installation</h1>
 <p>some installation directions</p>
