@@ -10,8 +10,8 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
 
 # Table of Contents
 
-<a href="#installation"> Installation </a>
-<a href="#contributing"> Contributing </a>
+<a href="#installation"> Installation </a> <br>
+<a href="#contributing"> Contributing </a> <br>
 <a href="#credits"> Credits </a>
 <a href="#lincense"> Lincense </a>
 
