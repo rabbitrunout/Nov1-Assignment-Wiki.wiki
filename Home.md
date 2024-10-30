@@ -16,7 +16,7 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
 
 
 <h1 id="installation">Installation</h1>
-<ol><p> Overview of the Wiki</p></ol>
+<p> Overview of the Wiki</p>
 <p> Purpose and Scope</p>
 <p> Key Features</p>
 <p>&nbsp;</p>
