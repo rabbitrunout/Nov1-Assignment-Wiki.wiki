@@ -72,7 +72,15 @@ These tools provide features such as templates, routing, authentication and secu
 <p>&nbsp;</p>
 
 🎯 <h3 id="careers">Application development careers</h3>
-<p>Application developers can find many job opportunities in various industries, such as IT, finance, education, health, entertainment, and government. According to the U.S. Bureau of Labor Statistics, the median annual wage for software developers in 2019 was $107,510 and the projected job growth from 2019 to 2029 was a remarkable 22%, much faster than the average for all occupations. Some of the common job titles for application developers are web developer, mobile developer, software engineer, and software architect. A web developer is responsible for creating and maintaining websites and web applications using web technologies such as HTML, CSS, JavaScript, and PHP. A mobile developer is responsible for creating and maintaining mobile applications for iOS, Android, or Windows platforms using native or cross-platform technologies such as Swift, Kotlin, or Flutter. A software engineer is responsible for designing and developing software applications using software engineering principles and practices such as object-oriented programming, agile methodology, and testing. A software architect is responsible for defining and overseeing the overall structure, design, and quality of software applications using software architecture patterns and standards such as MVC, REST, and microservices.</p>
+<p>Application developers can find many job opportunities in various industries such as :<br>
+<li>IT</li>
+<li>finance</li>
+<li>education</li>
+<li>health</li>
+<li>entertainment</li>
+<li>government</li>
+<br>
+ According to the U.S. Bureau of Labor Statistics, the median annual wage for software developers in 2019 was $107,510 and the projected job growth from 2019 to 2029 was a remarkable 22%, much faster than the average for all occupations. Some of the common job titles for application developers are web developer, mobile developer, software engineer, and software architect. A web developer is responsible for creating and maintaining websites and web applications using web technologies such as HTML, CSS, JavaScript, and PHP. A mobile developer is responsible for creating and maintaining mobile applications for iOS, Android, or Windows platforms using native or cross-platform technologies such as Swift, Kotlin, or Flutter. A software engineer is responsible for designing and developing software applications using software engineering principles and practices such as object-oriented programming, agile methodology, and testing. A software architect is responsible for defining and overseeing the overall structure, design, and quality of software applications using software architecture patterns and standards such as MVC, REST, and microservices.</p>
 <p>&nbsp;</p>
 
 
