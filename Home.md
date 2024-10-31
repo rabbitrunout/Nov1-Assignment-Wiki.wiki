@@ -31,8 +31,8 @@ Application developers can create various applications based on the needs and pr
 🎯 <h3 id="process">Application development process</h3>
 <p>
 Application developers adhere to a structured process to create software applications that meet the requirements and expectations of their clients or users. This process typically involves:
- <ol>
-  📓 <li> planning</li>
+ 
+  📓  planning
   🖌️ <li> designing</li>
   👨‍💻 <li> coding</li>
   🧪 <li> testing</li>
