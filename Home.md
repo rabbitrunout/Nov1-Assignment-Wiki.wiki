@@ -1,3 +1,4 @@
+
 <h1>Welcome to the Nov1-Assignment-Wiki wiki!</h1>
 
 
@@ -9,12 +10,14 @@
 This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It is a simple demonstration of a wiki.
 
 # 📘 Table of Contents
+<ol>
  <li> <a href="#types">Types of applications </a> </li>
  <li> <a href="#process"> Application development process</a>  </li>
  <li> <a href="#skills"> Application development skills </a> </li>
  <li> <a href="#tools"> Application development tools </a> </li>
  <li> <a href="#careers"> Application development careers </a> </li>
  <li> <a href="#consider"> Here’s what else to consider</a> </li>
+ </ol>
 <br>
 <br>
 
@@ -56,8 +59,8 @@ Furthermore, communication skills are important for application developers to ef
 
 🎯 <h3 id="tools">Application development tools</h3>
 <p>
-Application developers use a variety of tools to help them create software applications more quickly, easily, and effectively. 
-Common tools include web frameworks like :<br>
+ Application developers use a variety of tools to help them create software applications more quickly, easily, and effectively. 
+ Common tools include web frameworks like :<br>
 - Django<br>
 - Ruby on Rails<br>
 - Laravel<br>
@@ -68,7 +71,7 @@ Common tools include web frameworks like :<br>
 - IDEs like Visual Studio Code, Eclipse, PyCharm, and Xcode; <br>
 - version control systems like Git, SVN, Mercurial, and Bitbucket<br>
 <br>
-These tools provide features such as templates, routing, authentication and security for web application development; store user information, transactions and preferences; allow applications to communicate with other applications or services; provide specific functionality or features for applications; provide a comprehensive environment for application development; and help developers track and manage changes to their code</p>
+ These tools provide features such as templates, routing, authentication and security for web application development; store user information, transactions and preferences; allow applications to communicate with other applications or services; provide specific functionality or features for applications; provide a comprehensive environment for application development; and help developers track and manage changes to their code</p>
 <p>&nbsp;</p>
 
 🎯 <h3 id="careers">Application development careers</h3>
@@ -81,9 +84,9 @@ These tools provide features such as templates, routing, authentication and secu
 <li>government</li>
 <br>
  According to the U.S. Bureau of Labor Statistics, the median annual wage for software developers in 2019 was $107,510 and the projected job growth from 2019 to 2029 was a remarkable 22%, much faster than the average for all occupations. Some of the common job titles for application developers are web developer, mobile developer, software engineer, and software architect. 
-A web developer is responsible for creating and maintaining websites and web applications using web technologies such as <b>HTML, CSS, JavaScript,</b> and <b>PHP.</b> 
+ A web developer is responsible for creating and maintaining websites and web applications using web technologies such as <b>HTML, CSS, JavaScript,</b> and <b>PHP.</b> 
 <br>
-A mobile developer is responsible for creating and maintaining mobile applications for <b>iOS, Android, or Windows</b> platforms using native or cross-platform technologies such as <b>Swift, Kotlin, or Flutter.</b>
+ A mobile developer is responsible for creating and maintaining mobile applications for <b>iOS, Android, or Windows</b> platforms using native or cross-platform technologies such as <b>Swift, Kotlin, or Flutter.</b>
 <br>
  A software engineer is responsible for designing and developing software applications using software engineering principles and practices such as object-oriented programming, agile methodology, and testing. A software architect is responsible for defining and overseeing the overall structure, design, and quality of software applications using software architecture patterns and standards such as MVC, REST, and microservices.</p>
 <p>&nbsp;</p>
