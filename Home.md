@@ -48,11 +48,27 @@ Finally, in the maintaining stage, the application is monitored, updated, improv
 <p>&nbsp;</p>
 
 🎯 <h3 id="skills">Application development skills</h3>
-<p>Application developers require a range of skills to craft software applications that are dependable, efficient, and user-friendly. Proficiency in one or more programming languages, such as Java, Python, C#, or JavaScript is essential for application developers to write clean and reusable code. Additionally, application developers need to be knowledgeable of the different technologies and tools used for application development, like web frameworks, databases, APIs, libraries, IDEs, and version control systems. Moreover, problem-solving skills are necessary to analyze complex problems and debug and troubleshoot any issues. Furthermore, communication skills are important for application developers to effectively communicate with clients, users, and other developers as well as explain technical concepts and requirements. Lastly, creativity skills are necessary for application developers to come up with original ideas and design attractive and intuitive user interfaces and features.</p>
+<p>
+Application developers require a range of skills to craft software applications that are dependable, efficient, and user-friendly. Proficiency in one or more programming languages, such as Java, Python, C#, or JavaScript is essential for application developers to write clean and reusable code. Additionally, application developers need to be knowledgeable of the different technologies and tools used for application development, like web frameworks, databases, APIs, libraries, IDEs, and version control systems. 
+Moreover, problem-solving skills are necessary to analyze complex problems and debug and troubleshoot any issues. 
+Furthermore, communication skills are important for application developers to effectively communicate with clients, users, and other developers as well as explain technical concepts and requirements. Lastly, creativity skills are necessary for application developers to come up with original ideas and design attractive and intuitive user interfaces and features.</p>
 <p>&nbsp;</p>
 
 🎯 <h3 id="tools">Application development tools</h3>
-<p>Application developers use a variety of tools to help them create software applications more quickly, easily, and effectively. Common tools include web frameworks like Django, Ruby on Rails, Laravel, and Express; databases like MySQL, MongoDB, PostgreSQL, and Firebase; APIs such as Google Maps API, OpenWeather API, and Stripe API; libraries such as jQuery, React, Bootstrap, and Chart.js; IDEs like Visual Studio Code, Eclipse, PyCharm, and Xcode; and version control systems like Git, SVN, Mercurial, and Bitbucket. These tools provide features such as templates, routing, authentication and security for web application development; store user information, transactions and preferences; allow applications to communicate with other applications or services; provide specific functionality or features for applications; provide a comprehensive environment for application development; and help developers track and manage changes to their code</p>
+<p>
+Application developers use a variety of tools to help them create software applications more quickly, easily, and effectively. 
+Common tools include web frameworks like :
+- Django<br>
+- Ruby on Rails<br>
+- Laravel<br>
+- Express<br>
+- databases like MySQL, MongoDB, PostgreSQL, and Firebase;<br>
+- APIs such as Google Maps API, OpenWeather API, and Stripe API; <br>
+- libraries such as jQuery, React, Bootstrap, and Chart.js;<br>
+- IDEs like Visual Studio Code, Eclipse, PyCharm, and Xcode; <br>
+- version control systems like Git, SVN, Mercurial, and Bitbucket<br>
+<br>
+These tools provide features such as templates, routing, authentication and security for web application development; store user information, transactions and preferences; allow applications to communicate with other applications or services; provide specific functionality or features for applications; provide a comprehensive environment for application development; and help developers track and manage changes to their code</p>
 <p>&nbsp;</p>
 
 🎯 <h3 id="careers">Application development careers</h3>
