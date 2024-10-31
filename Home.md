@@ -3,7 +3,7 @@ Welcome to the Nov1-Assignment-Wiki wiki!
 
 
 
-# What does an application developer do?
+# 🙈 What does an application developer do?
 
 # Description
 This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It is a simple demonstration of a wiki.
