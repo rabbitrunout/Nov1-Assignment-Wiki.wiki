@@ -97,7 +97,7 @@ A mobile developer is responsible for creating and maintaining mobile applicatio
 
 
 
-<br> © 2024 
+<br> Using artificial intelligence and the potential of the LinkedIn community © 2024 
 
 
 
