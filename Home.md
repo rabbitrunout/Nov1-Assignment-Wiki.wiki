@@ -21,15 +21,29 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
 🎯 <h3 id="types">Types of applications </h3>
 <p> 
 Application developers can create various applications based on the needs and preferences of their clients or users. Web applications, for example, are software programs that run on web browsers and servers and can be accessed from any device with an internet connection, such as online shopping, social media, and e-learning platforms. 
-<li>Mobile applications, on the other hand, are software programs that run on smartphones, tablets, and other mobile devices and are downloadable from app stores or websites; some examples are games, fitness, and navigation apps. </li>
-<li>Desktop applications are software programs that run on personal computers and laptops and can be installed from disks, downloads, or networks; common desktop applications include word processors, spreadsheets, and photo editors. </li>
-<li>Lastly, embedded applications are software programs that run on specific hardware devices such as smart TVs, cameras, and cars to provide specialized functions and features (e.g. voice assistants, face recognition, parking sensors).</li>
+📱 <li> Mobile applications, on the other hand, are software programs that run on smartphones, tablets, and other mobile devices and are downloadable from app stores or websites; some examples are games, fitness, and navigation apps. </li>
+💻 <li>Desktop applications are software programs that run on personal computers and laptops and can be installed from disks, downloads, or networks; common desktop applications include word processors, spreadsheets, and photo editors. </li>
+📺 <li>Lastly, embedded applications are software programs that run on specific hardware devices such as smart TVs, cameras, and cars to provide specialized functions and features (e.g. voice assistants, face recognition, parking sensors).</li>
 </p>
 
 <p>&nbsp;</p>
 
 🎯 <h3 id="process">Application development process</h3>
-<p>Application developers adhere to a structured process to create software applications that meet the requirements and expectations of their clients or users. This process typically involves planning, designing, coding, testing, deploying, and maintaining. During the planning stage, the application developer evaluates the project’s needs and goals, defines the scope and specifications, and creates a plan and budget. In the designing stage, the application developer creates the user interface, architecture, database, and chooses the technologies and tools to use. Coding is when the source code is written using one or more programming languages and frameworks. Testing involves checking the functionality, performance, security, and usability of the application to identify any errors or bugs. The application is then released to a target platform or environment in the deploying stage. Finally, in the maintaining stage, the application is monitored, updated, improved upon, and technical support is provided.</p>
+<p>
+Application developers adhere to a structured process to create software applications that meet the requirements and expectations of their clients or users. This process typically involves:
+ <ol>
+  📓 <li> planning</li>
+  🖌️ <li> designing</li>
+  👨‍💻 <li> coding</li>
+  🧪 <li> testing</li>
+  🏬 <li> deploying</li>
+  📣 <li> maintaining</li>
+ </ol>
+During the planning stage, the application developer evaluates the project’s needs and goals, defines the scope and specifications, and creates a plan and budget. In the designing stage, the application developer creates the user interface, architecture, database, and chooses the technologies and tools to use. 
+Coding is when the source code is written using one or more programming languages and frameworks. 
+Testing involves checking the functionality, performance, security, and usability of the application to identify any errors or bugs. 
+The application is then released to a target platform or environment in the deploying stage. 
+Finally, in the maintaining stage, the application is monitored, updated, improved upon, and technical support is provided.</p>
 <p>&nbsp;</p>
 
 🎯 <h3 id="skills">Application development skills</h3>
