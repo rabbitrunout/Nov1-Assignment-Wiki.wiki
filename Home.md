@@ -15,6 +15,8 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
  <li> <a href="#tools"> Application development tools </a> </li>
  <li> <a href="#careers"> Application development careers </a> </li>
  <li> <a href="#consider"> Here’s what else to consider</a> </li>
+<br>
+<br>
 
 🎯 <h3 id="types">Types of applications </h3>
 <p> Application developers can create various applications based on the needs and preferences of their clients or users. Web applications, for example, are software programs that run on web browsers and servers and can be accessed from any device with an internet connection, such as online shopping, social media, and e-learning platforms. Mobile applications, on the other hand, are software programs that run on smartphones, tablets, and other mobile devices and are downloadable from app stores or websites; some examples are games, fitness, and navigation apps. Desktop applications are software programs that run on personal computers and laptops and can be installed from disks, downloads, or networks; common desktop applications include word processors, spreadsheets, and photo editors. Lastly, embedded applications are software programs that run on specific hardware devices such as smart TVs, cameras, and cars to provide specialized functions and features (e.g. voice assistants, face recognition, parking sensors).</p>
