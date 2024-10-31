@@ -81,14 +81,18 @@ These tools provide features such as templates, routing, authentication and secu
 <li>government</li>
 <br>
  According to the U.S. Bureau of Labor Statistics, the median annual wage for software developers in 2019 was $107,510 and the projected job growth from 2019 to 2029 was a remarkable 22%, much faster than the average for all occupations. Some of the common job titles for application developers are web developer, mobile developer, software engineer, and software architect. 
-A web developer is responsible for creating and maintaining websites and web applications using web technologies such as <b>HTML, CSS, JavaScript,</b> and PHP. A mobile developer is responsible for creating and maintaining mobile applications for iOS, Android, or Windows platforms using native or cross-platform technologies such as Swift, Kotlin, or Flutter. A software engineer is responsible for designing and developing software applications using software engineering principles and practices such as object-oriented programming, agile methodology, and testing. A software architect is responsible for defining and overseeing the overall structure, design, and quality of software applications using software architecture patterns and standards such as MVC, REST, and microservices.</p>
+A web developer is responsible for creating and maintaining websites and web applications using web technologies such as <b>HTML, CSS, JavaScript,</b> and <b>PHP.</b> 
+<br>
+A mobile developer is responsible for creating and maintaining mobile applications for <b>iOS, Android, or Windows</b> platforms using native or cross-platform technologies such as <b>Swift, Kotlin, or Flutter.</b>
+<br>
+ A software engineer is responsible for designing and developing software applications using software engineering principles and practices such as object-oriented programming, agile methodology, and testing. A software architect is responsible for defining and overseeing the overall structure, design, and quality of software applications using software architecture patterns and standards such as MVC, REST, and microservices.</p>
 <p>&nbsp;</p>
 
 
 
 
 ❓ <h3 id="consider">Here’s what else to consider</h3>
-<p>This is a space to share examples, stories, or insights that don’t fit into any of the previous sections. What else would you like to add?</p>
+<p><b>This is a space to share examples, stories, or insights that don’t fit into any of the previous sections. What else would you like to add?</b></p>
 <p>&nbsp;</p>
 
 
