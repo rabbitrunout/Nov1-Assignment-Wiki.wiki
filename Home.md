@@ -40,7 +40,7 @@ This is the wiki portion of my 3rd Assignment for the VCC course in Oct 2024. It
 
 
 
-❓ <h3 id="comsider">Here’s what else to consider</h3>
+❓ <h3 id="consider">Here’s what else to consider</h3>
 <p>This is a space to share examples, stories, or insights that don’t fit into any of the previous sections. What else would you like to add?</p>
 <p>&nbsp;</p>
 
