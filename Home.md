@@ -32,13 +32,14 @@ Application developers can create various applications based on the needs and pr
 <p>
 Application developers adhere to a structured process to create software applications that meet the requirements and expectations of their clients or users. This process typically involves:
  
-  📓  planning
-  🖌️ <li> designing</li>
-  👨‍💻 <li> coding</li>
-  🧪 <li> testing</li>
-  🏬 <li> deploying</li>
-  📣 <li> maintaining</li>
- </ol>
+  📓  planning <br>
+  🖌️  designing<br>
+  👨‍💻  coding<br>
+  🧪  testing<br>
+  🏬  deploying<br>
+  📣  maintaining<br>
+ <br>
+ <br>
 During the planning stage, the application developer evaluates the project’s needs and goals, defines the scope and specifications, and creates a plan and budget. In the designing stage, the application developer creates the user interface, architecture, database, and chooses the technologies and tools to use. 
 Coding is when the source code is written using one or more programming languages and frameworks. 
 Testing involves checking the functionality, performance, security, and usability of the application to identify any errors or bugs. 
